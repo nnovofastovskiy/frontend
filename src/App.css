@@ -1,0 +1,56 @@
+/* frontend/src/App.css */
+.app {
+  text-align: center;
+}
+
+.app-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+}
+
+.main-content {
+  display: flex;
+  height: calc(100vh - 60px);
+}
+
+.main-content>* {
+  height: 100%;
+}
+
+.sidebar {
+  width: 100px;
+  padding: 20px;
+}
+
+.canvas {
+  position: relative;
+  width: 80%;
+  height: 600px;
+  border: 1px solid #ccc;
+}
+
+.voltage-source,
+.resistor,
+.capacitor {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+}
+
+.voltage-source {
+  background-color: #ffcccb;
+}
+
+.resistor {
+  background-color: #e6ffe6;
+}
+
+.capacitor {
+  background-color: #ccfaff;
+}
